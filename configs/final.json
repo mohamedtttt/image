@@ -1,0 +1,25 @@
+{
+  "pipeline": "C",
+  "order": [
+    "close",
+    "fill",
+    "open"
+  ],
+  "close": [
+    "rect",
+    17,
+    3
+  ],
+  "open": [
+    "ellipse",
+    5,
+    3
+  ],
+  "filter": true,
+  "min_area": 0.002,
+  "max_area": 0.15,
+  "min_aspect": 1.5,
+  "max_aspect": 7.0,
+  "min_extent": 0.45,
+  "size_power": 0.5
+}
